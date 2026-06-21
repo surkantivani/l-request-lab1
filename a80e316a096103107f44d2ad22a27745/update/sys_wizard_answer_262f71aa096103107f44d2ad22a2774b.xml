@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>label</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>label</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="IP collections" name="IP collections">d9b46a105b36201048501e991e81c7e3</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-21 06:26:53</sys_created_on>
+        <sys_id>262f71aa096103107f44d2ad22a2774b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>label</sys_name>
+        <sys_package display_value="L-Request" source="x_cdltd_l_request">a80e316a096103107f44d2ad22a27745</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="L-Request">a80e316a096103107f44d2ad22a27745</sys_scope>
+        <sys_update_name>sys_wizard_answer_262f71aa096103107f44d2ad22a2774b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 06:26:53</sys_updated_on>
+        <table/>
+        <target_url>x_cdltd_l_request_l_file1.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>
